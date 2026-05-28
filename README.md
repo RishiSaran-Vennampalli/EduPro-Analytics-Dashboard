@@ -67,3 +67,6 @@ project/
 ├── screenshots/
 ├── requirements.txt
 └── README.md
+
+## Live Dashboard
+https://edupro-analytics-dashboard.streamlit.app/
