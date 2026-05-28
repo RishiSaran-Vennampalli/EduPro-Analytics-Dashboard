@@ -55,7 +55,8 @@ Platform overview and navigation.
 Business recommendations and findings.
 
 ---
-
+## 6. Live Dashboard
+https://edupro-analytics-dashboard.streamlit.app/
 ## Project Structure
 
 ```text
@@ -68,5 +69,3 @@ project/
 ├── requirements.txt
 └── README.md
 
-## Live Dashboard
-https://edupro-analytics-dashboard.streamlit.app/
